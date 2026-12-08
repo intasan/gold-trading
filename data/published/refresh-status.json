@@ -1,10 +1,10 @@
 {
-  "workflow_run_id": "47899364122",
-  "exported_at": "2026-12-07T19:13:01.935416Z",
-  "rows": 2499,
+  "workflow_run_id": "48128167571",
+  "exported_at": "2026-12-08T18:18:24.796400Z",
+  "rows": 2502,
   "source_status": {
-    "gold_api_xag": "success",
     "gold_api_xau": "success",
+    "gold_api_xag": "success",
     "frankfurter": "success",
     "worldbank": "success"
   },
