@@ -1,8 +1,8 @@
 {
-  "exported_at": "2026-12-12T22:06:01.403941Z",
-  "row_count": 2514,
-  "csv_sha256": "dc35856bfa9c4f756ade39c45be1150282f4f8aa54b651391704fdc857d4366d",
-  "snapshot_sha256": "7326ac5486894c023ef1beaa7403e5dd6d35a568f378bc0ed53eebde32900440",
+  "exported_at": "2026-12-13T21:29:04.244280Z",
+  "row_count": 2517,
+  "csv_sha256": "dfb40e9bb053d29717f47aac8c9ec996baa4cfbb8305079fd776343a3bb2858f",
+  "snapshot_sha256": "158b7aff04bd7057e689b0cefa00c21860430022542b925f4fc7031e30a294af",
   "source_urls": {
     "worldbank": {
       "name": "World Bank · Pink Sheet",
