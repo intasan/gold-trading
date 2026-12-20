@@ -1,7 +1,7 @@
 {
-  "workflow_run_id": "50296966765",
-  "exported_at": "2026-12-18T12:40:29.489610Z",
-  "rows": 2531,
+  "workflow_run_id": "50623001378",
+  "exported_at": "2026-12-20T12:09:38.105497Z",
+  "rows": 2534,
   "source_status": {
     "gold_api_xau": "success",
     "gold_api_xag": "success",
