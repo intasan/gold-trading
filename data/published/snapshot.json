@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-30T14:16:19.877483Z",
+  "exported_at": "2026-12-31T14:29:13.876705Z",
   "delivery": "Recorded pipeline export; browser does not query data providers",
   "sources": {
     "worldbank": {
@@ -28,27 +28,27 @@
       "series": "USDTHB",
       "frequency": "daily",
       "unit": "THB per USD (reference rate)",
-      "rows": 51,
+      "rows": 52,
       "first_period": "2026-11-03",
-      "last_period": "2026-12-30"
+      "last_period": "2026-12-31"
     },
     {
       "source": "gold_api",
       "series": "XAG",
       "frequency": "quote",
       "unit": "USD/troy oz (spot quote)",
-      "rows": 52,
+      "rows": 53,
       "first_period": "2026-11-03T17:10:26Z",
-      "last_period": "2026-12-30T14:15:55Z"
+      "last_period": "2026-12-31T14:28:57Z"
     },
     {
       "source": "gold_api",
       "series": "XAU",
       "frequency": "quote",
       "unit": "USD/troy oz (spot quote)",
-      "rows": 52,
+      "rows": 53,
       "first_period": "2026-11-03T17:10:27Z",
-      "last_period": "2026-12-30T14:15:55Z"
+      "last_period": "2026-12-31T14:28:57Z"
     },
     {
       "source": "worldbank",
@@ -83,31 +83,31 @@
       "source": "frankfurter",
       "series": "USDTHB",
       "frequency": "daily",
-      "observed_at": "2026-12-30",
-      "value": 33.986,
+      "observed_at": "2026-12-31",
+      "value": 34.0,
       "unit": "THB per USD (reference rate)",
-      "retrieved_at": "2026-12-30T14:16:16.740590Z",
-      "raw_sha256": "204d7abecf24ab5785ea57352c9df1df27956d1bb5004d65ee1faf90a940cab5"
+      "retrieved_at": "2026-12-31T14:29:10.827236Z",
+      "raw_sha256": "50344b1b789b1c322bd52bed10592e97e27290cdff7501aadf0ee579ad48f39c"
     },
     {
       "source": "gold_api",
       "series": "XAG",
       "frequency": "quote",
-      "observed_at": "2026-12-30T14:15:55Z",
-      "value": 41.321499,
+      "observed_at": "2026-12-31T14:28:57Z",
+      "value": 43.0495,
       "unit": "USD/troy oz (spot quote)",
-      "retrieved_at": "2026-12-30T14:16:16.858875Z",
-      "raw_sha256": "e56550a7bb2da2c3382a2b7c0c761d9c49e5600fdcbc9c9bc174aedf49c0aa19"
+      "retrieved_at": "2026-12-31T14:29:10.931465Z",
+      "raw_sha256": "e820ea8d08e87e6ecce284953144d7c74f0aec387546da1be01f7ea62e11d995"
     },
     {
       "source": "gold_api",
       "series": "XAU",
       "frequency": "quote",
-      "observed_at": "2026-12-30T14:15:55Z",
-      "value": 3546.310059,
+      "observed_at": "2026-12-31T14:28:57Z",
+      "value": 3584.810059,
       "unit": "USD/troy oz (spot quote)",
-      "retrieved_at": "2026-12-30T14:16:16.858990Z",
-      "raw_sha256": "7876473da3adf84580007f2b947eec70e0470ebf7b1acacb47ff08fd4303b0fe"
+      "retrieved_at": "2026-12-31T14:29:10.929532Z",
+      "raw_sha256": "5745c5e036cb9af9b3795fd2a088b3e5bd1dd66590b2a281780f869b9d19d68d"
     }
   ],
   "history": {
@@ -9757,13 +9757,13 @@
   "quality": {
     "duplicate_keys": 0,
     "invalid_prices": 0,
-    "rows": 2564,
+    "rows": 2567,
     "monthly_average_and_spot_are_separate": true
   },
   "pipeline": {
-    "id": "c71ccb48-4e13-46c4-aa75-18b86f5c3875",
-    "started_at": "2026-12-30T14:16:16.470510Z",
-    "finished_at": "2026-12-30T14:16:17.382428Z",
+    "id": "d8c8e044-a683-4c6d-8e7d-530702d4d456",
+    "started_at": "2026-12-31T14:29:10.562773Z",
+    "finished_at": "2026-12-31T14:29:11.431324Z",
     "status": "success",
     "sources": {
       "frankfurter": {
@@ -9776,26 +9776,10 @@
           "url": "https://api.frankfurter.dev/v2/rate/USD/THB",
           "final_url": "https://api.frankfurter.dev/v2/rate/USD/THB",
           "http_status": 200,
-          "retrieved_at": "2026-12-30T14:16:16.740590Z",
-          "sha256": "204d7abecf24ab5785ea57352c9df1df27956d1bb5004d65ee1faf90a940cab5",
+          "retrieved_at": "2026-12-31T14:29:10.827236Z",
+          "sha256": "50344b1b789b1c322bd52bed10592e97e27290cdff7501aadf0ee579ad48f39c",
           "cached": false,
-          "file": "frankfurter-204d7abecf24ab5785ea57352c9df1df27956d1bb5004d65ee1faf90a940cab5.json"
-        }
-      },
-      "gold_api_xag": {
-        "status": "success",
-        "extracted_rows": 1,
-        "inserted_rows": 1,
-        "existing_rows": 0,
-        "error": null,
-        "provenance": {
-          "url": "https://api.gold-api.com/price/XAG",
-          "final_url": "https://api.gold-api.com/price/XAG",
-          "http_status": 200,
-          "retrieved_at": "2026-12-30T14:16:16.858875Z",
-          "sha256": "e56550a7bb2da2c3382a2b7c0c761d9c49e5600fdcbc9c9bc174aedf49c0aa19",
-          "cached": false,
-          "file": "gold_api_xag-e56550a7bb2da2c3382a2b7c0c761d9c49e5600fdcbc9c9bc174aedf49c0aa19.json"
+          "file": "frankfurter-50344b1b789b1c322bd52bed10592e97e27290cdff7501aadf0ee579ad48f39c.json"
         }
       },
       "gold_api_xau": {
@@ -9808,10 +9792,26 @@
           "url": "https://api.gold-api.com/price/XAU",
           "final_url": "https://api.gold-api.com/price/XAU",
           "http_status": 200,
-          "retrieved_at": "2026-12-30T14:16:16.858990Z",
-          "sha256": "7876473da3adf84580007f2b947eec70e0470ebf7b1acacb47ff08fd4303b0fe",
+          "retrieved_at": "2026-12-31T14:29:10.929532Z",
+          "sha256": "5745c5e036cb9af9b3795fd2a088b3e5bd1dd66590b2a281780f869b9d19d68d",
           "cached": false,
-          "file": "gold_api_xau-7876473da3adf84580007f2b947eec70e0470ebf7b1acacb47ff08fd4303b0fe.json"
+          "file": "gold_api_xau-5745c5e036cb9af9b3795fd2a088b3e5bd1dd66590b2a281780f869b9d19d68d.json"
+        }
+      },
+      "gold_api_xag": {
+        "status": "success",
+        "extracted_rows": 1,
+        "inserted_rows": 1,
+        "existing_rows": 0,
+        "error": null,
+        "provenance": {
+          "url": "https://api.gold-api.com/price/XAG",
+          "final_url": "https://api.gold-api.com/price/XAG",
+          "http_status": 200,
+          "retrieved_at": "2026-12-31T14:29:10.931465Z",
+          "sha256": "e820ea8d08e87e6ecce284953144d7c74f0aec387546da1be01f7ea62e11d995",
+          "cached": false,
+          "file": "gold_api_xag-e820ea8d08e87e6ecce284953144d7c74f0aec387546da1be01f7ea62e11d995.json"
         }
       },
       "worldbank": {
@@ -9824,7 +9824,7 @@
           "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "final_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "http_status": 200,
-          "retrieved_at": "2026-12-30T14:16:16.625685Z",
+          "retrieved_at": "2026-12-31T14:29:10.688423Z",
           "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
           "cached": false,
           "file": "worldbank-d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14.xlsx",
@@ -9835,7 +9835,7 @@
   },
   "model": {
     "status": "evaluated",
-    "evaluated_at": "2026-12-30T14:16:18.571833Z",
+    "evaluated_at": "2026-12-31T14:29:12.609646Z",
     "frequency": "monthly",
     "target": "Next observed monthly average gold price, USD/troy oz",
     "series_start": "2000-01-01",
